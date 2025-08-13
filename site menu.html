@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Descomplicado - Sua Liberdade na Cozinha Começa Agora!</title>
+    
+    <!-- Pixel Fictício -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '123456789012345');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=123456789012345&ev=PageView&noscript=1"
+    /></noscript>
+    
+    <!-- Código ClickAlt Fictício -->
+    <script>
+        (function(c,l,i,c,k,a,l,t){c[k]=c[k]||function(){
+        (c[k].q=c[k].q||[]).push(arguments)};
+        a=l.createElement(i);t=l.getElementsByTagName(i)[0];
+        a.async=1;a.src='https://clickalt.com.br/js/ca.js';
+        t.parentNode.insertBefore(a,t)})(window,document,'script','ClickAlt');
+        ClickAlt('init', 'CA-FICTICIO-123456');
+        ClickAlt('track', 'PageView');
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #FFFDD0;
+        }
+
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #53692f 0%, #6b8e3a 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>') repeat;
+            opacity: 0.3;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header h2 {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: #FFFDD0;
+        }
+
+        .hero-text {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Header Mockup */
+        .header-mockup {
+            margin: 40px 0 30px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .header-mockup-item {
+            max-width: 400px;
+        }
+
+        .header-mockup-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .mockup-description {
+            font-size: 1rem;
+            margin-top: 20px;
+            color: #FFFDD0;
+            opacity: 0.9;
+        }
+
+        /* CTA Button */
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #e35336 0%, #ff6b47 100%);
+            color: white;
+            padding: 20px 40px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(227, 83, 54, 0.4);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(227, 83, 54, 0.6);
+        }
+
+        /* Sections */
+        .section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-alt {
+            background: white;
+            margin: 40px 0;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            font-size: 2.2rem;
+            color: #53692f;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .section h3 {
+            font-size: 1.5rem;
+            color: #e35336;
+            margin: 30px 0 15px 0;
+        }
+
+        .section p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        /* Problem Section */
+        .problem-section {
+            background: linear-gradient(135deg, #ff6b47 0%, #e35336 100%);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            margin: 40px 0;
+            border-radius: 20px;
+        }
+
+        .problem-section h2 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .problem-list {
+            font-size: 1.1rem;
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .problem-list .x-mark {
+            color: #FFFDD0;
+        }
+
+        /* Steps Section */
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .step-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, #53692f 0%, #6b8e3a 100%);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 0 auto 20px auto;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 5px solid #e35336;
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        /* Price Section */
+        .price-section {
+            background: linear-gradient(135deg, #53692f 0%, #6b8e3a 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin: 40px 0;
+            border-radius: 20px;
+        }
+
+        .price-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .old-price {
+            font-size: 1.5rem;
+            text-decoration: line-through;
+            opacity: 0.7;
+            margin-bottom: 10px;
+        }
+
+        .new-price {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #FFFDD0;
+            margin: 20px 0;
+        }
+
+        .price-installments {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            background: white;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            background: #53692f;
+            color: white;
+            padding: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #6b8e3a;
+        }
+
+        .faq-answer {
+            padding: 20px;
+            display: none;
+        }
+
+        .faq-answer.active {
+            display: block;
+        }
+
+        /* Testimonials */
+        .testimonial {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            border-left: 5px solid #e35336;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #53692f;
+        }
+
+        /* Centered sections */
+        .centered-section {
+            text-align: center;
+        }
+
+        .centered-section .features-grid {
+            justify-items: center;
+        }
+
+        /* Footer */
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .header {
+                padding: 30px 15px;
+            }
+            
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .header h2 {
+                font-size: 1.1rem;
+            }
+            
+            .hero-text {
+                font-size: 1rem;
+            }
+            
+            .cta-button {
+                font-size: 1.1rem;
+                padding: 15px 30px;
+            }
+            
+            .mockup-container {
+                gap: 20px;
+            }
+            
+            .header-mockup-item {
+                max-width: 300px;
+            }
+            
+            .section {
+                padding: 40px 15px;
+            }
+            
+            .section h2 {
+                font-size: 1.8rem;
+            }
+            
+            .problem-section {
+                padding: 40px 15px;
+            }
+            
+            .problem-section h2 {
+                font-size: 1.6rem;
+            }
+            
+            .new-price {
+                font-size: 2.2rem;
+            }
+            
+            .steps-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .step-card, .feature-card {
+                padding: 20px;
+            }
+            
+            .price-section {
+                padding: 40px 15px;
+            }
+            
+            .testimonial {
+                padding: 20px;
+            }
+            
+            .faq-item {
+                margin: 15px 0;
+            }
+            
+            .faq-question {
+                padding: 15px;
+                font-size: 0.95rem;
+            }
+            
+            .faq-answer {
+                padding: 15px;
+            }
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Pulse animation for CTA buttons */
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1>🍽️ Menu Descomplicado</h1>
+            <h2>Sua Liberdade na Cozinha Começa Agora!</h2>
+            <p class="hero-text">
+                Chega de se perguntar "O que vamos comer hoje?" 🤔 A resposta está aqui! 
+                Transforme sua rotina na cozinha com <strong>52 cardápios prontos</strong> para o ano inteiro, 
+                com listas de compras inteligentes e receitas passo a passo. 
+                Diga adeus ao estresse e olá à sua nova vida culinária! ✨
+            </p>
+            <a href="#oferta" class="cta-button pulse">Quero Meu Menu Agora!</a>
+            
+            <!-- Mockup integrado no header -->
+            <div class="header-mockup">
+                <div class="header-mockup-item">
+                    <img src="img/mockup.png" alt="Menu Descomplicado - Mockup" height="1200px" width="1200px">
+                </div>
+            </div>
+            <p class="mockup-description">
+                 Use no celular, tablet ou computador. Imprima se preferir!
+            </p>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <h2>😰 A Dor que Você Conhece Bem: O Ciclo Vicioso da Cozinha</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 20px;">
+                Você se pega todos os dias na mesma situação: o relógio avança, a fome aperta, 
+                e a pergunta "o que vamos cozinhar hoje?" ecoa na sua mente... 😵‍💫
+            </p>
+            <div class="problem-list">
+            <p><span class="x-mark">❌</span> Falta de ideias e criatividade</p>
+            <p><span class="x-mark">❌</span> Mesmice dos pratos que se repetem</p>
+            <p><span class="x-mark">❌</span> Desperdício de tempo no planejamento</p>
+            <p><span class="x-mark">❌</span> Estresse na hora das refeições</p>
+            <p><span class="x-mark">❌</span> Idas desnecessárias ao supermercado</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Steps Section -->
+    <section class="section">
+        <h2>🎯 Sua Nova Rotina em Apenas 3 Passos Simples</h2>
+        <div class="steps-container">
+            <div class="step-card fade-in">
+                <div class="step-number">1</div>
+                <h3>📱 Acesse o Cardápio da Semana</h3>
+                <p>
+                    Esqueça os livros de receitas empoeirados! Seu cardápio semanal está sempre à mão, 
+                    no celular, tablet ou computador. 52 cardápios completos, um para cada semana do ano! 📅
+                </p>
+            </div>
+            <div class="step-card fade-in">
+                <div class="step-number">2</div>
+                <h3>🛒 Vá ao Mercado com Lista Perfeita</h3>
+                <p>
+                    Chega de idas e vindas desnecessárias! Lista de compras detalhada e calculada 
+                    para a semana inteira. Uma única ida ao supermercado! 💰
+                </p>
+            </div>
+            <div class="step-card fade-in">
+                <div class="step-number">3</div>
+                <h3>👩‍🍳 Cozinhe com Confiança</h3>
+                <p>
+                    Passo a passo detalhado com Mise en Place, Modo de Preparo e Finalização. 
+                    É como ter um chef particular te guiando! 👨‍🍳✨
+                </p>
+            </div>
+        </div>
+    </section>
+
+        <!-- Features Section -->
+        <section class="section section-alt centered-section">
+        <h2>O Que Você Recebe ao Adquirir o Menu Descomplicado</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📅</div>
+                <h3>52 Cardápios Semanais Completos</h3>
+                <p>
+                    Um cardápio novo para cada semana do ano! Todo mês, 4 cardápios novos são disponibilizados. 
+                    Nunca mais repita pratos! 🔄
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛍️</div>
+                <h3>Lista de Compras Otimizada</h3>
+                <p>
+                    Lista calculada com todos os ingredientes da semana. Uma única ida ao mercado, 
+                    economia de tempo e dinheiro! 💸
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔄</div>
+                <h3>Lista de Substituições Inteligentes</h3>
+                <p>
+                    3 opções diferentes para cada ingrediente. Adapte ao gosto da família e 
+                    aproveite promoções! 🏷️
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📖</div>
+                <h3>Receitas Detalhadas</h3>
+                <p>
+                    Passo a passo completo com Mise en Place, Modo de Preparo e Finalização. 
+                    Cozinhe como um chef! 👨‍🍳
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🍽️</div>
+                <h3>Almoços Especiais de Domingo</h3>
+                <p>
+                    Pratos especiais para reunir a família no fim de semana, 
+                    sem passar horas na cozinha! 👨‍👩‍👧‍👦
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🥶</div>
+                <h3>Guia de Armazenamento</h3>
+                <p>
+                    Aprenda a conservar ingredientes na geladeira e freezer, 
+                    com dicas de pré-preparo! ❄️
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dietary Profiles -->
+    <section class="section">
+        <h2>🌱 Adapte Seu Cardápio: 5 Perfis Alimentares</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">💚</div>
+                <h3>Saudável</h3>
+                <p>Alimentação equilibrada e nutritiva, sem abrir mão do sabor!</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌾</div>
+                <h3>Sem Glúten</h3>
+                <p>Alternativas seguras e deliciosas para quem evita o glúten!</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🥛</div>
+                <h3>Sem Lactose</h3>
+                <p>Substituições inteligentes para pratos saborosos e sem desconforto!</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🥕</div>
+                <h3>Vegetariano</h3>
+                <p>Variedade de opções ricas em vegetais e proteínas vegetais!</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌿</div>
+                <h3>Vegano</h3>
+                <p>Soluções completas para uma dieta 100% vegetal e nutritiva!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience -->
+    <section class="section section-alt">
+        <h2>O Menu Descomplicado É Perfeito Para Você Se...</h2>
+        <div style="text-align: left; max-width: 800px; margin: 0 auto;">
+            <p style="font-size: 1.2rem; margin-bottom: 15px; text-align: left;">
+                ✅ Você se estressa pensando todos os dias no que cozinhar<br>
+                Chega de quebrar a cabeça! Tenha seus cardápios prontos! 🧠💭
+            </p>
+            <p style="font-size: 1.2rem; margin-bottom: 15px; text-align: left;">
+                ✅ Cansou de fazer as receitas de sempre<br>
+                52 cardápios diferentes + 4 novos por mês = variedade garantida! 🎨
+            </p>
+            <p style="font-size: 1.2rem; margin-bottom: 15px; text-align: left;">
+                ✅ Quer ir para a cozinha sabendo exatamente o que preparar<br>
+                Lista de compras + passo a passo = confiança total! 💪
+            </p>
+            <p style="font-size: 1.2rem; margin-bottom: 15px; text-align: left;">
+                ✅ Não quer decidir na hora abrindo a geladeira<br>
+                Planejamento semanal = tranquilidade garantida! 😌
+            </p>
+            <p style="font-size: 1.2rem; margin-bottom: 30px; text-align: left;">
+                ✅ Quer cardápios prontos para o ano todo<br>
+                Acesso vitalício = solução permanente! ♾️
+            </p>
+        </div>
+    </section>
+
+    <!-- Price Section -->
+    <section class="price-section" id="oferta">
+        <div class="price-container">
+            <h2>🔥 Oferta Exclusiva: Liberdade na Cozinha por um Preço Irresistível!</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 20px;">
+                Se fôssemos somar o valor de cada cardápio, listas de compras, receitas detalhadas 
+                e todo o tempo que você vai ganhar... 💰
+            </p>
+            <div class="old-price">Valor total: R$ 582,00</div>
+            <p style="font-size: 1.5rem; font-weight: bold; margin-bottom: 20px;">
+                🎉 OFERTA EXCLUSIVA — SOMENTE HOJE! 🎉
+            </p>
+            <div class="new-price">6x de R$ 6,32</div>
+            <div class="price-installments">ou R$ 37,90 à vista</div>
+            <p style="margin-bottom: 30px;">
+                💳 Pagamento único • 🔒 Acesso vitalício • 📱 Use em qualquer dispositivo
+            </p>
+            <a href="#" class="cta-button pulse" style="font-size: 1.5rem; padding: 25px 50px;">
+                GARANTIR MINHA LIBERDADE NA COZINHA!
+            </a>
+            <p style="font-size: 0.9rem; margin-top: 20px; opacity: 0.8;">
+                ⚠️ Oferta por tempo limitado! Garante já o seu!
+            </p>
+        </div>
+    </section>
+
+    <!-- Bonus Section -->
+    <section class="section">
+        <h2>🎁 Bônus Exclusivos Inclusos (Sem Custo Extra!)</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🍰</div>
+                <h3>Receitas de Sobremesas Rápidas</h3>
+                <p>Deliciosas sobremesas em minutos, com ingredientes do dia a dia!</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🥪</div>
+                <h3>Lanches & Sanduíches</h3>
+                <p>Soluções práticas para cafés, lancheiras e jantares expressos!</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🍲</div>
+                <h3>Sopas & Cremes</h3>
+                <p>Opções reconfortantes para noites frias e refeições leves!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-alt centered-section">
+        <h2>O Que Nossas Clientes Dizem</h2>
+        <div class="testimonial">
+            <p class="testimonial-text">
+                "Finalmente encontrei a solução para o meu maior problema na cozinha! 
+                Agora tenho mais tempo para minha família e as refeições estão muito mais variadas. 
+                Recomendo demais! 😍"
+            </p>
+            <p class="testimonial-author">- Maria Silva, São Paulo</p>
+        </div>
+        <div class="testimonial">
+            <p class="testimonial-text">
+                "O Menu Descomplicado mudou minha vida! Não preciso mais ficar pensando no que cozinhar 
+                e as listas de compras são perfeitas. Vale cada centavo! 💰"
+            </p>
+            <p class="testimonial-author">- Ana Costa, Rio de Janeiro</p>
+        </div>
+        <div class="testimonial">
+            <p class="testimonial-text">
+                "Sou mãe de 3 filhos e trabalho fora. Esse produto foi um presente dos céus! 
+                Praticidade e sabor em um só lugar. 🙏"
+            </p>
+            <p class="testimonial-author">- Carla Oliveira, Belo Horizonte</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <h2>❓ Perguntas Frequentes</h2>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                🔒 O pagamento é seguro?
+            </div>
+            <div class="faq-answer">
+                <p>
+                    Sim, absolutamente! Utilizamos plataformas de pagamento líderes de mercado, 
+                    com as mais avançadas tecnologias de criptografia. Seus dados estão 100% protegidos! 🛡️
+                </p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                ⏰ As receitas são rápidas e os ingredientes fáceis de encontrar?
+            </div>
+            <div class="faq-answer">
+                <p>
+                    Com certeza! A maioria dos pratos pode ser preparada em até 30 minutos, 
+                    com ingredientes comuns encontrados em qualquer supermercado. 
+                    E se não encontrar algo, temos a lista de substituições! 🔄
+                </p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                🖨️ Posso imprimir as receitas?
+            </div>
+            <div class="faq-answer">
+                <p>
+                    Sim! Você pode imprimir todos os 52 cardápios completos com mais de 780 receitas, 
+                    listas de compras e substituições. Muitos clientes encadernam para ter um livro físico! 📚
+                </p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                📋 O que faz parte de cada Cardápio Semanal?
+            </div>
+            <div class="faq-answer">
+                <p>
+                    Cada cardápio inclui: Menu de segunda a sexta, lista de compras por dia, 
+                    lista calculada para a semana toda, substituições para diferentes perfis alimentares 
+                    e receitas detalhadas com passo a passo completo! 📝
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="price-section">
+        <div class="price-container">
+            <h2>⏰ Não Perca Esta Oportunidade Única!</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 30px;">
+                Mais de 3.000 pessoas já transformaram suas vidas na cozinha! 
+                Seja a próxima! 🌟
+            </p>
+            <div class="new-price">6x de R$ 6,32</div>
+            <div class="price-installments">ou R$ 37,90 à vista</div>
+            <a href="#" class="cta-button pulse" style="font-size: 1.5rem; padding: 25px 50px;">
+                SIM! QUERO TRANSFORMAR MINHA COZINHA AGORA!
+            </a>
+            <div style="display: flex; align-items: center; justify-content: center; gap: 30px; margin-top: 20px; flex-wrap: wrap;">
+                <div style="text-align: left;">
+                    <p style="font-size: 1rem; margin: 0;">
+                        ✅ Acesso imediato por e-mail<br>
+                        ✅ Garantia de 7 dias<br>
+                        ✅ Suporte completo<br>
+                        ✅ Pagamento 100% seguro
+                    </p>
+                </div>
+                <div>
+                    <img src="img/garantia.png" alt="Selo de Garantia de 7 Dias" style="width: 120px; height: auto;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Menu Descomplicado. Todos os direitos reservados.</p>
+            <p>Este site não é afiliado ao Facebook ou qualquer entidade do Facebook.</p>
+            <p>
+                <a href="#" style="color: #FFFDD0;">Política de Privacidade</a> | 
+                <a href="#" style="color: #FFFDD0;">Termos de Uso</a> | 
+                <a href="#" style="color: #FFFDD0;">Contato</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle
+        function toggleFaq(element) {
+            const answer = element.nextElementSibling;
+            const isActive = answer.classList.contains('active');
+            
+            // Close all FAQ answers
+            document.querySelectorAll('.faq-answer').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Open clicked FAQ if it wasn't active
+            if (!isActive) {
+                answer.classList.add('active');
+            }
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationDelay = '0s';
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.step-card, .feature-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Add loading animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
